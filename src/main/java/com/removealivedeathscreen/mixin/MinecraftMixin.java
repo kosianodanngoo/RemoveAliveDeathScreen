@@ -1,5 +1,6 @@
 package com.removealivedeathscreen.mixin;
 
+import com.removealivedeathscreen.Config;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.DeathScreen;
 import net.minecraft.client.gui.screens.Screen;
@@ -20,6 +21,9 @@ public class MinecraftMixin {
 
     @Inject(method = "setScreen", at = @At("HEAD"), cancellable = true)
     public void setScreenMixin(Screen pScreen ,CallbackInfo ci) {
+        if (!Config.IS_ENABLED.get()) {
+            return;
+        }
         if (this.player == null || this.screen != null || this.player.getHealth() <= 0.0F) {
             return;
         }
