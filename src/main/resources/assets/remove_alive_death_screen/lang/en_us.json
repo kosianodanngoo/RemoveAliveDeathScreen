@@ -1,0 +1,5 @@
+{
+  "commands.remove_alive_death_screen.toggle.success": "RemoveAliveDeathScreen is %s",
+  "commands.remove_alive_death_screen.enabled": "Enabled",
+  "commands.remove_alive_death_screen.disabled": "Disabled"
+}

@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.removealivedeathscreen.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "remove_alive_death_screen.refmap.json",
+  "mixins": [
+  ],
+  "client": [
+    "ClientPacketListenerMixin",
+    "LivingEntityMixin",
+    "MinecraftMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
